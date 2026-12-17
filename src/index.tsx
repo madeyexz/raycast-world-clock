@@ -379,7 +379,6 @@ function ClockActionPanel({
         <Action
           title="Open Raycast Extension Preferences"
           icon={Icon.Gear}
-          shortcut={{ modifiers: ["cmd"], key: "," }}
           onAction={openExtensionPreferences}
         />
       </ActionPanel.Section>
